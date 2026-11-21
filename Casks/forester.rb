@@ -1,6 +1,6 @@
 cask "forester" do
-  version "1.1.1"
-  sha256 "3cc97aa9886ba45e8f6ef665fdb780976591588fdf76991957b07c42763fccf9"
+  version "1.2.0"
+  sha256 "86b2d449608e0a9fdfbf3923d86222e1106752d8656b04a08161a3ec5e6bd5f3"
 
   url "https://github.com/versaminds/forester/releases/download/v#{version}/Forester.dmg"
   name "Forester"
