@@ -1,6 +1,6 @@
 cask "wayfinder" do
-  version "1.4.2"
-  sha256 "1c927e1aa0528548d9e9dfc611f195961f197c74cfd599ea22c9148a36715445"
+  version "1.5.2"
+  sha256 "506badf2a0e0aa220fcdbb4210aec8b15373d405be008d8acce5d745df33cb08"
 
   url "https://downloads.versaminds.live/wayfinder/Wayfinder-#{version}.dmg"
   name "Wayfinder"
