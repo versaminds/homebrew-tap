@@ -13,8 +13,9 @@ brew install --cask versaminds/tap/wayfinder
 brew install --cask versaminds/tap/forester
 ```
 
-[Wayfinder](https://wayfinder.versaminds.live/): SSH terminals, files, a host
-monitor and Kubernetes in one app, by VersaMinds. Free to try for 7 days.
+[Wayfinder](https://wayfinder.versaminds.live/): the Mac terminal and SSH client
+with AI built in, on your own model, by VersaMinds. SFTP, Remote Desktop, VNC and
+Kubernetes in the same app. Free to try for 7 days.
 
 [Forester](https://forester.versaminds.live/): the LDAP and Active Directory
 browser for Mac, by VersaMinds. Free to use.

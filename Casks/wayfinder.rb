@@ -1,10 +1,10 @@
 cask "wayfinder" do
-  version "1.8.2"
-  sha256 "088cbb3d853f73cbd2169e8ae0efe8aa579500a1db870444020a3c1a2a4a2680"
+  version "1.8.3"
+  sha256 "c8f84cd6da8cc6c360e3d08b407627fe3c741166cf6c56e97e4c08d1acbf0268"
 
   url "https://downloads.versaminds.live/wayfinder/Wayfinder-#{version}.dmg"
   name "Wayfinder"
-  desc "SSH terminals, files, a host monitor and Kubernetes in one app"
+  desc "Terminal and SSH client with AI on your own model, SFTP, RDP and Kubernetes"
   homepage "https://wayfinder.versaminds.live/"
 
   livecheck do
